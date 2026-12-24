@@ -1,0 +1,13 @@
+{
+  "name": "alertes-abonnements",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-e2e.mjs",
+    "register-discord": "node scripts/register-discord-commands.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

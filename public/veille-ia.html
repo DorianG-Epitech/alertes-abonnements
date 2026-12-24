@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Newsletter automatique de veille IA — Veille &amp; Alertes</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-idea="79">
+  <div class="wrap">
+    <nav>
+  <a class="brand" href="/">Veille &amp; Alertes</a>
+  <div class="links">
+    <a href="/marches-publics">Marchés publics</a>
+    <a href="/crypto-telegram">Bot Telegram</a>
+    <a href="/discord-bot">Bot Discord</a>
+    <a href="/baisse-prix">Baisse de prix</a>
+    <a href="/bodacc">BODACC</a>
+    <a href="/stages-tech">Stages tech</a>
+    <a href="/veille-ia">Veille IA</a>
+    <a href="/newsletter-marches">Newsletter Marchés</a>
+  </div>
+</nav>
+    <section class="hero">
+      <span class="badge">Service #79 • Hugging Face + ArXiv cs.AI + Hacker News</span>
+      <h1>Newsletter automatique de veille IA</h1>
+      <p class="lead">Chaque semaine, l'essentiel de la recherche et de l'écosystème IA compilé automatiquement à partir de sources publiques vérifiées, avec attribution complète.</p>
+      <div class="grid">
+        <div class="card"><h3>Offre Gratuite</h3><div class="price">0 €/mois</div><p>Édition hebdomadaire gratuite financée par sponsors éthiques.</p></div>
+        <div class="card" id="pro"><h3>Offre Pro</h3><div class="price">7 €/mois ou Sponsoring</div><p>Édition approfondie 2x/semaine + résumés techniques détaillés et emplacements sponsors.</p></div>
+      </div>
+      
+    </section>
+
+    
+
+    <section class="panel">
+      <h2>Aperçu en direct (données publiques réelles)</h2>
+      <form id="filter-form" class="search-bar">
+        <input id="filter-q" type="text" placeholder="Ex: LLM, agents, vision..." />
+        <button type="submit">Actualiser</button>
+      </form>
+      <p id="preview-meta" style="font-size:13px;color:var(--muted);margin:0 0 12px;"></p>
+      <ul id="preview-list" class="item-list"></ul>
+    </section>
+
+    <section class="panel" id="signup">
+      <h2>S'inscrire gratuitement (opt-in RGPD)</h2>
+      <form id="signup-form" class="signup">
+        <input id="email" type="email" required placeholder="votre@email.fr" />
+        <input id="keyword" type="text" placeholder="Mot-clé ou filtre (optionnel) — Ex: LLM, agents, vision..." />
+        <label class="check">
+          <input id="consent" type="checkbox" required />
+          <span>J'accepte de recevoir les alertes demandées par e-mail. Aucun spam, désinscription en un clic à tout moment (RGPD).</span>
+        </label>
+        <button type="submit">Activer mon alerte</button>
+        <div id="signup-status" class="status-msg"></div>
+      </form>
+    </section>
+
+    <footer>
+      Service indépendant de veille automatisée sur données publiques ouvertes. Conforme RGPD (opt-in explicite, désinscription en un clic).
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
